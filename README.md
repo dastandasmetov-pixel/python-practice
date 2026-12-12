@@ -12,6 +12,20 @@ Python exercises and small projects from nFactorial School.
 | `problem4.py` | Counts even and odd digits in a 5-digit number |
 | `problem5.py` | Prints ASCII codes of the first three characters of a string |
 
+## project-2: small programs
+
+| File | Description |
+|------|-------------|
+| `bits.py` | Counts how many bits a number needs in binary |
+| `calculator.py` | Console calculator: `+`, `-`, `*`, `/` |
+| `isPalindrome.py` | Checks whether a string is a palindrome |
+| `password.py` | Password check with a limited number of attempts |
+| `sumPositive.py` | Sums positive numbers until a negative number is entered |
+
+## project-3: to-do list
+
+`todolist.py` is a console to-do list app with a menu: show, add, mark as done, edit tasks and toggle completed tasks.
+
 ## How to run
 
-    python problem1.py
+    python filename.py
